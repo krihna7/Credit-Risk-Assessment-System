@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🏦 Explainable AI-Based Credit Risk Assessment and Credit Approval Prediction System
 
 An AI-powered Credit Risk Assessment System built using **Python, Machine Learning, Streamlit, and SHAP (Explainable AI)**. The application predicts credit approval outcomes, calculates risk scores, and explains the factors influencing each prediction.
@@ -304,3 +305,6 @@ This project is developed for educational and portfolio purposes. Predictions ar
 ⭐ If you find this project interesting, consider giving the repository a star!
 
 **Built with Python, Machine Learning, Streamlit, and Explainable AI.**
+=======
+# Credit_Risk_Assessment-Mini-Project-
+>>>>>>> origin/main
